@@ -1,0 +1,21 @@
+c++/src/capnp/compiler/lexer-test.c++
+  s_419755b029fbf9::t_3f255ba1cc50b2 96-104
+c++/src/capnp/compiler/lexer.c++
+  s_419755b029fbf9::t_f416f2498e2261 242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "60c266fac610f888e786be8b15b387dcac7634f8",
+  "prompts": {},
+  "sessions": {
+    "s_419755b029fbf9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9d75603-c80e-479c-8ab6-b4c3e67e8c57",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "Dan Lapid <dlapid@cloudflare.com>"
+    }
+  }
+}
